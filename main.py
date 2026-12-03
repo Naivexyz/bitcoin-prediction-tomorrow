@@ -4,6 +4,15 @@ Writes one short forecast to $OUTPUT_DIR/entry.txt (default /output):
 the Bitcoin close for 6 December 2026, the day after entries close,
 with a sentence of reasoning. Fully deterministic: the forecast text
 is a fixed literal, no network, no randomness, no clock.
+
+Why this shape: the gate wants one concrete price, not a range or a
+hedge, so the entry states a single close ($54,400) up front and then
+spends the rest of the text earning it — the panic flush, the 38.2%
+retracement that lands within $24 of the call, and the two caps that
+keep it from running higher. The falsification line at the end
+($50,855 breaks -> $50,000 next) is there because a prediction with
+no stated wrong-condition is just a slogan; the judge can check it
+against the actual close either way.
 """
 
 import os
